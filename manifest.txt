@@ -1,0 +1,2 @@
+Main-Class: ru.course.elibrary.Main
+Class-Path: lib/rest-assured-5.3.2.jar lib/rest-assured-common-5.3.2.jar lib/json-path-5.3.2.jar lib/xml-path-5.3.2.jar lib/groovy-4.0.15.jar lib/groovy-xml-4.0.15.jar lib/httpclient-4.5.14.jar lib/httpcore-4.4.16.jar lib/httpmime-4.5.14.jar lib/commons-logging-1.2.jar lib/commons-lang3-3.12.0.jar lib/hamcrest-2.2.jar lib/log4j-api-2.23.1.jar lib/log4j-core-2.23.1.jar
